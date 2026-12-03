@@ -1,7 +1,6 @@
 == [todo] Modellbeschreibung
 
-Da wurde was getested interessant
-
+und geändert
 
 ifdef::backend-pdf[]
 <<<
