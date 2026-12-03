@@ -7,6 +7,10 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 [cols="30%, 20%, 40%, 10%",options="header"]
 |===
 | Modell | gültig ab | Beschreibung | Link
+| SZ_Oekomorphologie_Fliessgewaesser_V4
+| 2026-06-12
+| Diese Datei enthält die Stammdaten des Datenmodells SZ_Oekomorphologie_Fliessgewaesser_V4.
+| https://raw.githubusercontent.com/ch-sz-geo/T002_stammdatenTest/32b1deca48fb96c116694501efc1ceccb1561e95/data/stammdaten.xtf[*Datei*]
 | SZ_Oekomorphologie_Fliessgewaesser_V2
 | 2026-06-12
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Oekomorphologie_Fliessgewaesser_V2.
