@@ -7,13 +7,12 @@
   xmlns:Units="http://www.interlis.ch/xtf/2.4/Units">
   <ili:headersection>
     <ili:models>
-      <ili:model>SZ_Oekomorphologie_Fliessgewaesser_V2</ili:model>
+      <ili:model>SZ_Oekomorphologie_Fliessgewaesser_V4</ili:model>
     </ili:models>
     <ili:sender>AGI SZ</ili:sender>
   </ili:headersection>
   <ili:datasection>
     <Stammdaten ili:bid="ch.sz.a026.stammdaten.2026-06-12">
-      <Absturzmaterial ili:tid="461ff699-e6c5-42c2-b0a1-e90d13c7354c"><Name>natürlich, kein</Name><Code>AbsturzMaterial1</Code><SortierNr>1</SortierNr><Bemerkung></Bemerkung></Absturzmaterial>
       <Absturzmaterial ili:tid="566a8b3f-0c19-4056-aa5a-e0f154707db3"><Name>Holz</Name><Code>AbsturzMaterial2</Code><SortierNr>2</SortierNr><Bemerkung></Bemerkung></Absturzmaterial>
       <Absturzmaterial ili:tid="f3035c8f-cb8c-46f5-8ff4-b23453082ca1"><Name>Fels, Steinblöcke</Name><Code>AbsturzMaterial3</Code><SortierNr>3</SortierNr><Bemerkung></Bemerkung></Absturzmaterial>
       <Absturzmaterial ili:tid="c9b38e57-e15c-439b-bbf9-86737b2c8b01"><Name>Beton, Steinpflästerung</Name><Code>AbsturzMaterial4</Code><SortierNr>4</SortierNr><Bemerkung></Bemerkung></Absturzmaterial>
