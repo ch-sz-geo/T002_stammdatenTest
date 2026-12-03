@@ -7,7 +7,7 @@
   xmlns:Units="http://www.interlis.ch/xtf/2.4/Units">
   <ili:headersection>
     <ili:models>
-      <ili:model>SZ_Oekomorphologie_Fliessgewaesser_V4</ili:model>
+      <ili:model>SZ_Oekomorphologie_Fliessgewaesser_V4_1</ili:model>
     </ili:models>
     <ili:sender>AGI SZ</ili:sender>
   </ili:headersection>
